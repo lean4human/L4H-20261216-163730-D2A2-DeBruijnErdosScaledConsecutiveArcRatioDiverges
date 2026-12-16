@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-163730-D2A2-DeBruijnErdosScaledConsecutiveArcRatioDiverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "39cab97d4bf4e4d9614a0047450eb28b17d2615613ac8838c0f57416d9228854",
+      "source": {
+        "revision": "99cda47bd9054c01e2416602ba7c5d0841e4ffae",
+        "path": "README.md",
+        "sha256": "f386fd78baa33147200a1b19b723750b23f2865bcd0cd71ec62224c68db29aca",
+        "authors": [
+          "N. G. de Bruijn",
+          "Paul Erdős"
+        ],
+        "locator": "Section 6, p. 17 (parallel p. 49), third expression and limit. Definitions in §1, p. 14 (parallel p. 46).",
+        "prior_credit": "De Bruijn and Erdős proved the lower bound in equation (5.7). Samuel Korsky proved the ratio divergence in arXiv:2609.07196v1, Theorem 1.1 and §5, retained in v2. François Clément and Stefan Steinerberger proved the matching order upper bound in Balanced stick breaking, Theorem 2."
+      },
+      "reading": {
+        "en": {
+          "statement": "Define the optimal constant by\n\n$$\\mu_r=\\inf_a\\limsup_{n\\to\\infty}\\frac{M_n^{(r)}(a)}{m_n^{(r)}(a)}.$$\n\nThe scaled ratio excess $r(\\mu_r-1)$ tends to $+\\infty$ through the positive integers. Equivalently, for every real $K$ there exists an integer $R\\ge1$ such that $\\mu_r>1+K/r$ for every integer $r\\ge R$.",
+          "title": "De Bruijn and Erdős’s conjecture on divergence of the scaled consecutive-arc ratio excess",
+          "value": "Formalize the eventual uniform growth of the optimal ratio excess after scaling by the number of consecutive gaps."
+        },
+        "zh": {
+          "statement": "定义最优常数\n\n$$\\mu_r=\\inf_a\\limsup_{n\\to\\infty}\\frac{M_n^{(r)}(a)}{m_n^{(r)}(a)}.$$\n\n当正整数 $r$ 趋于无穷时，比值的加权超额 $r(\\mu_r-1)$ 趋于 $+\\infty$。等价地，对每个实数 $K$，存在正整数 $R$，使每个整数 $r\\ge R$ 都满足 $\\mu_r>1+K/r$。",
+          "title": "德布鲁因–埃尔德什关于圆周连续弧长比值加权超额趋于无穷的猜想",
+          "value": "形式化将最优比值超额按连续间隙数加权后，对所有足够大的整数成立的增长结论。"
+        }
+      }
+    }
+  }
 }
